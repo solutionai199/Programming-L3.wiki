@@ -1,1 +1,7 @@
 # Functions
+
+# Variables
+
+# Constants
+
+# Arrays
