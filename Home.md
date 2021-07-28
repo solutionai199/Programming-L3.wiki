@@ -10,3 +10,9 @@
 * Player 2 will use arrow keys <br>
 * P1 will use x for attacking and q to shoot, P2 will have N & M <br>
 * Can move up and down screen as well as left and right <br> 
+### Enemies
+* Will have different types of enemies that the player will have to defeat
+* A Knight classes that focuses on close range attacks, well rounded character and will move straight to player <br>
+* A Tank class that is close range with little attack damage but lots of health and defense <br>
+* A Mage class which does medium range attacks with lots of damage but little health <br>
+* A Archer class which is long range and same stats as mage <br>
