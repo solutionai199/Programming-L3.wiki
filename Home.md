@@ -2,9 +2,10 @@
 ### Dungeon Dashers
 'Hack and slash' type game.
 <br>
-* Navigate through the map and defeat enemies in your way. Once you get to the end or defeat the last enemy you will complete the game.<br>
+* Navigate through the map and defeat enemies in your way. Once you defeat the last enemy you will complete the game.<br>
 * If the enemies hit your character you will lose lives and once it reaches 0, you will die and have to restart the game / level. <br>
 * Will support 2 players and have option for different difficulty 
+* Progress through the game by defeating enemies in the level, then moving to the right of canvas will change to next scene/level. <br>
 ### Movement
 * Play by using standard movement keys such as WASD <br>
 * Player 2 will use arrow keys <br>
