@@ -18,6 +18,8 @@
 * A Archer class which is long range and same stats as mage <br>
 <br>
 
+After consideration, two-player support was deemed too difficult and cut from the game.
+
 
 ## Planning
 Easy and Hard Differences <br>
