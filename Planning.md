@@ -18,7 +18,6 @@
 * A Archer class which is long range and same stats as mage <br>
 <br>
 
-After consideration, two-player support was deemed too difficult and cut from the game.
 
 ## Planning
 Easy and Hard Differences <br>
@@ -58,6 +57,5 @@ Now have to pick up arrows that drop from:
 * Clearing level
 
 
-After feedback from teacher, the hard difficulty is already challenging enough so I will not add-in limited arrows for the player.
 
 
