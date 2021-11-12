@@ -282,6 +282,9 @@
   var gravity; <br>
   var jumpForce; <br> 
   var jumping = false; <br>
+  var levelCounter; <br> 
+  var currentLevels; <br>
+
 
   //player 1 <br> 
   var pXpos; <br>
