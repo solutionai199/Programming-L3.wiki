@@ -12,10 +12,10 @@
 * Can move up and down screen as well as left and right <br> 
 ### Enemies
 * Will have different types of enemies that the player will have to defeat
-* A Knight classes that focuses on close range attacks, well rounded character and will move straight to player <br>
-* A Tank class that is close range with little attack damage but lots of health and defense <br>
-* A Mage class which does medium range attacks with lots of damage but little health <br>
-* A Archer class which is long range and same stats as mage <br>
+* A Knight class that focuses on close-range attacks, well-rounded character and will move straight to player <br>
+* A Tank class that is close-range with little attack damage but lots of health and defence <br>
+* A Mage class which does medium-range attacks with lots of damage but little health <br>
+* A Archer class which is long-range and same stats as mage <br>
 <br>
 
 
@@ -55,7 +55,10 @@ Now have to pick up arrows that drop from:
 * Spawns (Randomly)
 * Shops?
 * Clearing level
+<br>
 
+
+**This game plan was changed on multiple occasions throughout the project, adapting to become more user-friendly and easier to code so unnecessary parts were likely removed in order to get smooth gameplay.**
 
 
 
