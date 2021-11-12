@@ -51,8 +51,12 @@ Enemies:
 * Mage - 90 Health, 45 Attack, 2 Speed, 1 Attack Speed, 6.5 Defence (Added teleport ability) <br> 
 
 Items: <br>
-Now have to pick up arrows which drops from:
+
+Now have to pick up arrows that drop from:
 * Archers
 * Spawns (Randomly)
 * Shops?
 * Clearing level
+
+
+After feedback from teacher, the hard difficulty is already challenging enough so I will not add-in limited arrows for the player.
